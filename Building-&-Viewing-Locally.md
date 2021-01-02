@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- [Git](https://git-scm.com/)
+- [Git](https://git-scm.com/), version `>=2.x`
 - [Node.JS](https://nodejs.org/en/), version `>=15.x` 
 - [NPM](https://www.npmjs.com/), version `>=6.x`
 - Either [Chrome](https://www.google.com/chrome/) or [Firefox](https://www.mozilla.org/en-US/firefox/)
