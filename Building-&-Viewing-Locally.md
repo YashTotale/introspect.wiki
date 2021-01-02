@@ -1,4 +1,4 @@
-# Guidelines for building Introspect locally
+# Building & Viewing Locally
 
 ## Prerequisites
 
