@@ -42,4 +42,6 @@ On Firefox:
   - In the 'Temporary Extensions' section, click 'Load Temporary Add-on...'
   - Select `popup.html` in the build folder created in the previous step
 
+You can also view a web version of the extension by running `npm start`.
+
 **Note**: Firebase may not work as your local extension is not whitelisted
