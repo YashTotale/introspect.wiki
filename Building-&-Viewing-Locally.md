@@ -11,22 +11,22 @@
 
 ### Clone the GitHub repository
 
-    ```shell
-    $ git clone https://github.com/YashTotale/introspect.git
-    $ cd introspect
-    ```
+```shell
+$ git clone https://github.com/YashTotale/introspect.git
+$ cd introspect
+```
 
 ### Install dependencies
 
-    ```shell
-    $ npm install
-    ```
+```shell
+$ npm install
+```
 
 ### Build the project
 
-    ```shell
-    $ npm run build
-    ```
+```shell
+$ npm run build
+```
 
 ### Load the extension in the browser
 
