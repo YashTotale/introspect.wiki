@@ -31,13 +31,13 @@ $ npm run build
 ### Load the extension in the browser
 
 On Chrome:
-  - Go to chrome://extensions/
+  - Go to `chrome://extensions/`
   - Turn on Developer Mode
   - Click 'Load Unpacked'
   - Select the build folder created in the previous step
 
 On Firefox:
-  - Go to about:debugging
+  - Go to `about:debugging`
   - Select 'This Firefox' in the sidebar
   - In the 'Temporary Extensions' section, click 'Load Temporary Add-on...'
   - Select `popup.html` in the build folder created in the previous step
