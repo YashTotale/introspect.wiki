@@ -40,7 +40,7 @@ On Firefox:
   - Go to `about:debugging`
   - Select 'This Firefox' in the sidebar
   - In the 'Temporary Extensions' section, click 'Load Temporary Add-on...'
-  - Select `popup.html` in the build folder created in the previous step
+  - Select `popup.html` in the build folder created by the build script
 
 You can also view a web version of the extension by running `npm start`.
 
